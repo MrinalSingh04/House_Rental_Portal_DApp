@@ -111,8 +111,7 @@ All transactions (rent payments, security deposits) are handled **automatically 
 ## 🔗 Links
 
 - **Sepolia Etherscan:** [0x61f1e36bC1A0052f4Bd335d0B6BF98102B93d211](https://sepolia.etherscan.io/address/0x61f1e36bC1A0052f4Bd335d0B6BF98102B93d211)  
-- **Live Demo:** (Add frontend deployment link here)  
-- **Report Issues:** Open a GitHub issue in this repository  
+- **Live Demo:** (https://house-rent-dapp.vercel.app/)  
 
 ---
 
